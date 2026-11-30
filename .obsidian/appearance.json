@@ -1,5 +1,6 @@
 {
   "interfaceFontFamily": "JetBrains Maple Mono",
   "monospaceFontFamily": "JetBrains Maple Mono",
-  "textFontFamily": "JetBrains Maple Mono,OPPO Sans 4.0"
+  "textFontFamily": "JetBrains Maple Mono,OPPO Sans 4.0",
+  "showRibbon": true
 }
